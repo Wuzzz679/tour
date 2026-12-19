@@ -40,7 +40,7 @@ function App() {
   const [selectedImg, setSelectedImg] = useState(null);
   const [showScrollTop, setShowScrollTop] = useState(false);
 
-  const certificates = ['/images/cert1.jpg', '/images/cert2.jpg'];
+  const certificates = ['/images/cert.jpg'];
   
   // YOUR EXACT DATA AND IMAGE NAMES
   const tourData = [
